@@ -1,0 +1,19 @@
+# Python
+backend/.venv/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Node / Frontend / Electron
+frontend/node_modules/
+frontend/dist/
+desktop/node_modules/
+desktop/dist/
+npm-debug.log*
+
+# Environment, OS & legacy binaries
+.env
+.DS_Store
+*.log
+*.dll

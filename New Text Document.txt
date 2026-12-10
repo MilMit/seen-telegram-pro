@@ -1,0 +1,2 @@
+python3 seen.py channel_id post_id
+python3 seen.py https://t.me/aderianhome_shop/1551

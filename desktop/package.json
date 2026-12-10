@@ -1,0 +1,21 @@
+{
+  "name": "seen-telegram-pro-desktop",
+  "version": "2.0.0",
+  "description": "Cross-platform Desktop wrapper (Windows/macOS/Linux) for Seen Telegram Pro",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.seentelegram.pro",
+    "productName": "Seen Telegram Pro",
+    "win": { "target": "nsis" },
+    "mac": { "target": "dmg" },
+    "linux": { "target": "AppImage" }
+  }
+}
