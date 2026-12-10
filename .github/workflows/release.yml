@@ -72,6 +72,7 @@ jobs:
             flag: --mac dmg
             pattern: desktop/dist/*.dmg
     runs-on: ${{ matrix.os }}
+    continue-on-error: ${{ startsWith(matrix.os, 'macos') }}
     steps:
       - uses: actions/checkout@v4
 
